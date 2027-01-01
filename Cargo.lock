@@ -123,9 +123,9 @@ dependencies = [
 
 [[package]]
 name = "cc"
-version = "1.16.0"
+version = "1.17.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7739e4728d64ba8d226aaa7b43327ae0f9c96845bd55e846e2611132900b3be4"
+checksum = "355a626255fbe048b67062f9259b69c73477cf818a1e6a2d106bc5a02759bf6d"
 dependencies = [
  "find-msvc-tools",
  "shlex",
@@ -278,9 +278,9 @@ dependencies = [
 
 [[package]]
 name = "find-msvc-tools"
-version = "0.1.18"
+version = "0.1.19"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4bdf85a5bc8b49a7a104626cda0d7687a65acf630529b5486b88f92a0d1160c1"
+checksum = "0d1b9ec354a411fa7d951de8ee54c378126d56a67bb89840242de8472ee9322c"
 
 [[package]]
 name = "flate2"
@@ -406,7 +406,7 @@ dependencies = [
 
 [[package]]
 name = "libluna"
-version = "0.5.1"
+version = "0.5.2"
 dependencies = [
  "libluna-core",
  "libluna-platform",
@@ -416,15 +416,15 @@ dependencies = [
 
 [[package]]
 name = "libluna-core"
-version = "0.5.1"
+version = "0.5.2"
 
 [[package]]
 name = "libluna-i18n"
-version = "0.5.1"
+version = "0.5.2"
 
 [[package]]
 name = "libluna-platform"
-version = "0.5.1"
+version = "0.5.2"
 dependencies = [
  "calloop",
  "libc",
@@ -436,7 +436,7 @@ dependencies = [
 
 [[package]]
 name = "libluna-plugins"
-version = "0.5.1"
+version = "0.5.2"
 dependencies = [
  "flate2",
  "libc",
@@ -452,7 +452,7 @@ dependencies = [
 
 [[package]]
 name = "libluna-render"
-version = "0.5.1"
+version = "0.5.2"
 dependencies = [
  "fontdue",
  "libluna-core",
@@ -463,14 +463,14 @@ dependencies = [
 
 [[package]]
 name = "libluna-services"
-version = "0.5.1"
+version = "0.5.2"
 dependencies = [
  "libluna-core",
 ]
 
 [[package]]
 name = "libluna-widgets"
-version = "0.5.1"
+version = "0.5.2"
 dependencies = [
  "libluna-core",
  "libluna-render",
@@ -532,7 +532,7 @@ dependencies = [
 
 [[package]]
 name = "luna-text"
-version = "0.5.1"
+version = "0.5.2"
 dependencies = [
  "harfrust",
  "read-fonts",
